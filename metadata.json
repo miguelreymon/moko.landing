@@ -1,0 +1,6 @@
+{
+  "name": "Moko",
+  "description": "Moko es gratis: abre playmoko.es en la tele, apoya el móvil como cámara y juega con todo el cuerpo. Sin mandos, sin consola y sin instalar nada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
